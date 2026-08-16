@@ -1,0 +1,3 @@
+package com.example.communityapp.ui.theme
+// import androidx.compose.ui.graphics.Color
+// ...

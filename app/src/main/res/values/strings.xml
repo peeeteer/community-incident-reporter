@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Community Reporting</string>
+    <string name="recent_reports">Recent Reports</string>
+    <string name="header_desc">App Header Banner</string>
+    <string name="report_icon_desc">Report Category Icon</string>
+    <string name="take_photo">Take Photo</string>
+    <string name="photo_preview_desc">Photo Preview</string>
+    <string name="report_image_desc">Report Attachment Image</string>
+
+    <!-- Heatmap Strings -->
+    <string name="select_category">Select Category</string>
+    <string name="cat_safety">Safety</string>
+    <string name="cat_pothole">Pothole</string>
+    <string name="cat_trash">Trash</string>
+    <string name="cat_lighting">Lighting</string>
+    <string name="other_category">Other Category</string>
+</resources>
